@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent">#FF4081</color>
+
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="bg_light">#F5F7FA</color>
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+
+    <color name="present_bg">#E8F5E9</color>
+    <color name="present_text">#2E7D32</color>
+    <color name="absent_bg">#FFEBEE</color>
+    <color name="absent_text">#C62828</color>
+
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider">#DCDDE1</color>
+
+    <!-- Gradient Colors for Class Cards -->
+    <array name="class_card_colors">
+        <item>#FF6B6B</item> <!-- Reddish -->
+        <item>#4ECDC4</item> <!-- Teal -->
+        <item>#45B7D1</item> <!-- Blue -->
+        <item>#FFA07A</item> <!-- Salmon -->
+        <item>#98D8C8</item> <!-- Mint -->
+        <item>#F7DC6F</item> <!-- Yellow -->
+        <item>#BB8FCE</item> <!-- Purple -->
+        <item>#82E0AA</item> <!-- Green -->
+    </array>
+</resources>
